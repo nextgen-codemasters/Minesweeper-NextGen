@@ -1,15 +1,15 @@
-# Privacy Policy for Minesweeper-NextGen
+# Privacy Policy for Minesweeper 2.0
 
 **Effective date:** September 7, 2025  
 
-Minesweeper-NextGen ("the Game") is a free mobile game developed and published by NextGen Codemasters.  
+Minesweeper 2.0 ("the Game") is a free mobile game developed and published by NextGen Codemasters.  
 
 We value your privacy. This Privacy Policy explains how your information is handled when you use the Game.
 
 ---
 
 ## Information Collection and Use
-Minesweeper-NextGen does **not** collect, store, or share any personal data from its users.  
+Minesweeper 2.0 does **not** collect, store, or share any personal data from its users.  
 
 - The Game does not request access to contacts, files, or any personal information on your device.  
 - The Game does not collect statistics, analytics, or any form of user data.  
@@ -25,7 +25,7 @@ Since we do not collect any personal information, the Game is compliant with the
 ---
 
 ## Ads
-Minesweeper-NextGen may display third-party advertisements.  
+Minesweeper 2.0 may display third-party advertisements.  
 
 - Ads are provided through **Google AdMob** (and/or other Google Play–approved ad networks).  
 - These third-party services may collect certain information (such as device type, language, or general location) to provide personalized or contextual ads.  
